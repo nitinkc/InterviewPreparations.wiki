@@ -8,3 +8,16 @@ OPTIONALS
 7) Stream API
 
 
+	1. To enable functional programming in java
+		a. A function/procedure can directly be passed as an argument
+	2. Write more readable, maintainable and concise code.
+	3. To use API easily and effectively
+	4. To enable processing as well
+
+Lambda Expression is just an anonymous (nameless) function. 
+	the function which doesn’t have the name, return type and access modifiers. 
+
+Lambda Expression also known as anonymous functions or closures 
+
+
+
