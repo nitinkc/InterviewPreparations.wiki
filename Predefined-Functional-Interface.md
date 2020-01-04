@@ -1,0 +1,1 @@
+[Notes](https://github.com/nitinkc/JavaConcepts/blob/master/src/main/java/com/nitin/a16functionalInterface/notes.md)
